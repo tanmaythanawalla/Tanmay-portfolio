@@ -43,3 +43,4 @@ html.rvon .rv.in{opacity:1;transform:none}
 .li{font:400 17px/1.6 'Plus Jakarta Sans',sans-serif;color:#2B211A;margin:0 0 10px;padding-left:22px;position:relative;max-width:720px}
 .li:before{content:'';position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:50%;background:#6F4E37}
 .chip{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;background:#D6C8B4;color:#553A28;border-radius:999px;padding:9px 18px;font:500 14px/1.45 'Plus Jakarta Sans',sans-serif}
+.fn span:last-child{transition:color .2s ease}.fn:hover span:last-child{color:#6F4E37}
